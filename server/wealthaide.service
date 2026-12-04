@@ -1,0 +1,21 @@
+[Unit]
+Description=WealthAide API server
+After=network.target
+
+[Service]
+Type=simple
+User=wealthaide
+Group=wealthaide
+WorkingDirectory=/opt/wealthaide
+EnvironmentFile=/etc/wealthaide/env
+ExecStart=/usr/bin/python3 /opt/wealthaide/app.py
+Restart=on-failure
+RestartSec=3
+StateDirectory=wealthaide
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

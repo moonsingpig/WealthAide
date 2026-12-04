@@ -5,6 +5,26 @@
 ## User settings
 xcuserdata/
 
+## macOS
+.DS_Store
+
+## Local config & private infra（含演示口令、服务器信息，不入库）
+WealthAide/Config.swift
+server/DEPLOY.md
+
+## IDE / tooling
+.trae/
+.screenshots/
+
+## Python
+__pycache__/
+.pytest_cache/
+
+## Local data / secrets
+*.db
+*.sqlite
+.env
+
 ## Obj-C/Swift specific
 *.hmap
 
